@@ -4,8 +4,8 @@ App provides quick access for currancy rates of Privatbank and National bank of 
 ### Activity 1. 
 Provides currancy rates, trend.
 
-![01](https://cloud.githubusercontent.com/assets/26247800/24243326/690c542a-0fc3-11e7-874e-c1af8a6c1bdc.jpg)
-![05](https://cloud.githubusercontent.com/assets/26247800/24243980/c53b8502-0fc5-11e7-9e5d-d0470238fa11.jpg)
+![01](https://cloud.githubusercontent.com/assets/26247800/24244998/d23d05b0-0fc9-11e7-8965-faa43e854b36.jpg)
+![05](https://cloud.githubusercontent.com/assets/26247800/24245070/13782dde-0fca-11e7-916a-d4be549121d2.jpg)
 
 All values are getting with public API of privatbank and nbu:
 https://api.privatbank.ua/#p24/exchange
